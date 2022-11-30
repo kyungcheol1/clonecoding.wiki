@@ -15,3 +15,12 @@ done
 컨텐츠 중 가운데 slide 구현
 검색시 검색어 최근검색어에 입력
 visual 부분 slide 구현하기
+
+done 
+검색란 클릭시 창 나오기 구현 완료 // issue 다른곳 눌러서 창이 사라져야하는데 안사라짐
+컨텐츠 중 가운데 slide 구현
+검색시 검색어 xx 구현못함
+visual 부분 slide 구현 완료  // button bar미완료
+
+3일차
+visual 부분 컨텐츠 중 무한루프 slide 공부/ 구현 
