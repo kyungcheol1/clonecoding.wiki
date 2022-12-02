@@ -24,3 +24,18 @@ visual 부분 slide 구현 완료  // button bar미완료
 
 3일차
 visual 부분 컨텐츠 중 무한루프 slide 공부/ 구현 
+
+4일차
+visual 부분 컨텐츠 중 무한루프 slide 기반으로
+sircle slide부분, mouseover까지 구현
+pick content 구현
+화제의신상 slide, slide와 확대,
+확대시 확대 크기만큼 슬라이드 이동 할 수 있게 되는 기능 구현
+
+5일차 
+head popup 미완성이었던 곳 구현
+visual banner bar 구현 
+화제의신상 slide 확대 크기 만큼 이동 했을 때 
+제 자리를 못찾는 현상 수정 
+footer 부분 구현
+ 
