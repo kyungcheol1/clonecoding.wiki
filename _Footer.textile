@@ -34,7 +34,7 @@ pick content 구현
 
 5일차 
 head popup 미완성이었던 곳 구현
-visual banner bar 구현 
+visual banner bar 구현 // 기능 xx
 화제의신상 slide 확대 크기 만큼 이동 했을 때 
 제 자리를 못찾는 현상 수정 
 footer 부분 구현
